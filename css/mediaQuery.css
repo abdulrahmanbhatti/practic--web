@@ -1,0 +1,37 @@
+div {
+    height: 100px;
+    width: 100px;
+    background-color: #9ee70c;
+    /* transition-property: all;
+    transition-duration: 2s;
+    transition-timing-function: steps(5);
+    transition-delay: 2s; */
+    /* transition: all 2s ease-in 2s; */
+    /* transform: rotate(45deg); */
+}
+
+@media(min-width:600px) {
+    div {
+        background-color: #e81010;
+    }
+}
+
+@media(min-width : 300px)and (max-width:400px) {
+    div {
+        background-color: #0d037f;
+    }
+}
+
+div:hover {
+    background-color: aqua;
+    color: white;
+    font-size: 20px;
+    transition: all 2s ease-in 2s;
+    /* transform: translateY(20px); */
+    transform: skew(90deg);
+
+}
+
+div:active {
+    background-color: cornflowerblue;
+}

@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 
+#one {
+    font-weight: normal;
+    font-family: cursive;
+}
+
+#two {
+    font-weight: bold;
+    font-family: monospace;
+}
+
+#three {
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#four {
+    font-weight: lighter;
+
+} */
+#ine {
+    font-size: 50px;
+    text-transform: capitalize;
+}
+
+#two {
+    font-size: 40px;
+    text-transform: uppercase;
+}
+
+#three {
+    font-size: 60px;
+    text-transform: lowercase;
+
+}

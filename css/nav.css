@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+#navbar {
+    height: 60px;
+    background-color: #0f1111;
+
+}
+
+button {
+    background-color: #f08804;
+}
+
+#logo {
+    color: #f08804;
+    font-size: 25px;
+}
+
+a {
+    margin-right: 200px;
+    color: white;
+}
+
+
+.Countnetbox {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: #cd1515;
+    display: inline-block;
+}
+
+#content {
+    height: 1000px;
+
+}
+
+footer {
+    background-color: #0f1111;
+    color: #f6efefed;
+    text-align: center;
+}

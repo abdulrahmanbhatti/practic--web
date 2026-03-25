@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+div {
+
+    background-color: #98ff1b;
+    height: 100px;
+    width: 100px;
+    background-image: url("\images.jpeg");
+    background-size: cover;
+    position: fixed;
+    right: 0;
+}

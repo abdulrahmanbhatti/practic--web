@@ -1,0 +1,53 @@
+/* /* * {
+    margin: 0;
+    padding: 0;
+
+}
+
+div {
+    background-color: #f53d3d;
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    /* animation-name: colonization;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite; */
+/* animation: colonization 2s ease-in 0s infinite normal;
+} */
+/* 
+@keyframes colonization {
+    from {
+        left: 0px;
+        background-color: #f53d3d;
+    }
+
+    to {
+        left: 200px;
+        background-color: #5730ce;
+    }
+ }  */
+
+
+.loader {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 20px solid black;
+    border-top: 20px solid rgb(13, 70, 4);
+    animation: spin 1s ease-in-out 0s infinite normal;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
