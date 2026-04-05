@@ -100,3 +100,26 @@
     background-color: #ca7309;
 
 }
+.nav-search:hover{
+    border: 2px solid #ca7309;
+
+}
+
+span{
+    font-size: 0.7rem;
+}
+.nav-second{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+
+/* box 6 */
+.nav-cart i {
+font-size: 50px;
+
+}
+.nav-cart{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
