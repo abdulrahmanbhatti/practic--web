@@ -17,7 +17,7 @@ div {
     width: 100px;
     margin: 25px;
     padding: 25px;
-    display: inline-block;
+    /* display: inline-block; */
 }
 
 #box1 {

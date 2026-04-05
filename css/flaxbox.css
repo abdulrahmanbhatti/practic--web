@@ -6,7 +6,7 @@
 
 .container {
     height: 200px;
-    width: 800px;
+    width: 800px;   
     display: flex;
     flex-direction: row;
     /* justify-content: flex-end; */

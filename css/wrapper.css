@@ -1,0 +1,11 @@
+.container{
+height: 100px;
+ width:100px;
+ border: 2px solid black;
+ background-origin: 2 px solid black;
+
+}
+
+.wrapper{
+    background-size:cover;
+}
